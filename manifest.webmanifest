@@ -1,0 +1,10 @@
+{
+  "name": "Cabinet Pro",
+  "short_name": "Cabinet Pro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5f7",
+  "theme_color": "#183247",
+  "lang": "fa",
+  "dir": "rtl"
+}
